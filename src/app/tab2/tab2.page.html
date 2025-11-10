@@ -1,0 +1,21 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>Buscador</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-searchbar
+    [debounce]="500"
+    placeholder="Buscar manga..."
+    (ionInput)="handleInput($event)">
+  </ion-searchbar>
+
+  <ion-list>
+    @for (result of results; track result) {
+      <ion-item (click)="verDetalle(result.id)">
+        <ion-label>{{ result.title }}</ion-label>
+      </ion-item>
+    }
+  </ion-list>
+</ion-content>

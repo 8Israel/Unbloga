@@ -1,4 +1,4 @@
 export const environment = {
-  production: true,
-  apiUrlBase: 'https://tu-dominio.com/api/'
+  apiUrlBase: 'http://127.0.0.1:8000/api/',
+  production: true
 };
